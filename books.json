@@ -1,0 +1,79 @@
+{
+  "title": "Open Textbooks",
+  "intro": "A first-year course shelf across the sciences, humanities and social sciences.",
+  "route": "For a course on human behavior, read the chapters on learning in Psychology alongside the treatment of socialization in Sociology.",
+  "section": "Courses",
+  "color": "#005d54",
+  "books": [
+    {
+      "topic": "Life sciences",
+      "title": "Biology 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/biology-2e",
+      "note": "Follow energy through a cell from photosynthesis to respiration."
+    },
+    {
+      "topic": "Life sciences",
+      "title": "Anatomy and Physiology 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "note": "Locate the structures involved in a reflex arc."
+    },
+    {
+      "topic": "Physical sciences",
+      "title": "Chemistry 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "note": "Practice balancing reactions and calculating yields."
+    },
+    {
+      "topic": "Physical sciences",
+      "title": "College Physics 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/college-physics-2e",
+      "note": "Work through mechanics with algebra and trigonometry."
+    },
+    {
+      "topic": "Physical sciences",
+      "title": "Astronomy 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "note": "Learn how stellar spectra reveal composition."
+    },
+    {
+      "topic": "Society",
+      "title": "Psychology 2e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/psychology-2e",
+      "note": "Compare classical and operant conditioning."
+    },
+    {
+      "topic": "Society",
+      "title": "Introduction to Sociology 3e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/introduction-sociology-3e",
+      "note": "Study how institutions shape individual behavior."
+    },
+    {
+      "topic": "Society",
+      "title": "Principles of Economics 3e",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/principles-economics-3e",
+      "note": "Trace a tax through a supply and demand diagram."
+    },
+    {
+      "topic": "Humanities",
+      "title": "U.S. History",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/us-history",
+      "note": "Read primary sources alongside the narrative of Reconstruction."
+    },
+    {
+      "topic": "Humanities",
+      "title": "Introduction to Philosophy",
+      "source": "OpenStax",
+      "url": "https://openstax.org/details/books/introduction-philosophy",
+      "note": "Practice reconstructing arguments before evaluating them."
+    }
+  ]
+}
